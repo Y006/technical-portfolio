@@ -1,5 +1,6 @@
-# Homeward Swim
+# 个人技术展示
 
-Homeward Swim 的参赛项目展示，供 Grok Bot Chengdu Hackathon × Seeed Studio 柴火成都活动评审查阅。
+机械臂与具身智能实践，涵盖 SO-101 驱动、操作数据采集与策略训练部署。
 
-[项目展示页](https://y006.github.io/homeward-swim-chengdu/)
+- [个人技术展示](https://y006.github.io/homeward-swim-chengdu/)
+- [黑客松报名补充材料](https://y006.github.io/homeward-swim-chengdu/hackathon.html)
